@@ -121,5 +121,5 @@ feed:
 ## 一条命令 hexo deploy 会把生成好的网站推到仓库的 gh-pages 分支
 deploy:
   type: git
-  repo: https://github.com/muchuanyang/mcy.github.io.git
+  repo: git@github.com:muchuanyang/mcy.github.io.git
   branch: gh-pages
